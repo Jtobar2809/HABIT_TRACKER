@@ -471,11 +471,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\NumerosAPI\\NumerosAPI.csproj",
+      "projectUniqueName": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\NumerosAPI\\NumerosAPI.csproj",
       "projectName": "NumerosAPI",
-      "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\NumerosAPI\\NumerosAPI.csproj",
+      "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\NumerosAPI\\NumerosAPI.csproj",
       "packagesPath": "C:\\Users\\jtoba\\.nuget\\packages\\",
-      "outputPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\NumerosAPI\\obj\\",
+      "outputPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\NumerosAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jtoba\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -490,8 +490,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj": {
-              "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj"
+            "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj": {
+              "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj"
             }
           }
         }

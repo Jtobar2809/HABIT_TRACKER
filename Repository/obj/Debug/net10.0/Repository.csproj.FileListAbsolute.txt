@@ -10,3 +10,16 @@ D:\jtoba\Descargas\Numeros2 (V1)\Numeros2\Repository\obj\Debug\net10.0\Repositor
 D:\jtoba\Descargas\Numeros2 (V1)\Numeros2\Repository\obj\Debug\net10.0\refint\Repository.dll
 D:\jtoba\Descargas\Numeros2 (V1)\Numeros2\Repository\obj\Debug\net10.0\Repository.pdb
 D:\jtoba\Descargas\Numeros2 (V1)\Numeros2\Repository\obj\Debug\net10.0\ref\Repository.dll
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\bin\Debug\net10.0\Repository.deps.json
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\bin\Debug\net10.0\Repository.dll
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\bin\Debug\net10.0\Repository.pdb
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.csproj.AssemblyReference.cache
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.AssemblyInfoInputs.cache
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.AssemblyInfo.cs
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.csproj.CoreCompileInputs.cache
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.sourcelink.json
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.dll
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\refint\Repository.dll
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\Repository.pdb
+D:\jtoba\Descargas\Numeros2 (V1)\HABIT_TRACKER\Repository\obj\Debug\net10.0\ref\Repository.dll

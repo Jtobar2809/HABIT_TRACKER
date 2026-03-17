@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj": {}
+    "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj": {}
   },
   "projects": {
-    "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj": {
+    "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj",
+        "projectUniqueName": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj",
         "projectName": "Repository",
-        "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\Repository.csproj",
+        "projectPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\Repository.csproj",
         "packagesPath": "C:\\Users\\jtoba\\.nuget\\packages\\",
-        "outputPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\Numeros2\\Repository\\obj\\",
+        "outputPath": "D:\\jtoba\\Descargas\\Numeros2 (V1)\\HABIT_TRACKER\\Repository\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jtoba\\AppData\\Roaming\\NuGet\\NuGet.Config"

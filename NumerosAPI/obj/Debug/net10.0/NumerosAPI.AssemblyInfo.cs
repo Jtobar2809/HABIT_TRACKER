@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NumerosAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4483df69f4eb4388f89c49023e289d7af81665f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("NumerosAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NumerosAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
